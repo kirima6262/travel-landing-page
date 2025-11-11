@@ -1,0 +1,264 @@
+@font-face{
+    font-family: sen;
+    src: url(../font-family/Sen/Sen-VariableFont_wght.ttf);
+
+}
+body{
+    width: 100%;
+    background-color:#faf8ed ;
+    color: #000;
+    font-family: sen;
+}
+/*Debut nav-bar*/
+.nav-bar{  
+    display: flex;
+   
+    font-size: 20px;
+}
+
+.nav-content{
+    /*width: 80%;*/
+    margin: 0px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-nav {
+    display: flex;
+    gap: 30px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+.link ul{
+    align-items: center;
+    /*justify-content: center;*/
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    margin: 0px 80px;
+    width: 920px;
+}
+.boutton-nav{
+    border: 1px solid orangered;
+    display: flex;
+    align-items: center;
+    color: orangered;
+    border-radius: 50px;
+    width: 150px;
+    height: 35px;
+    justify-content: center;
+}
+/*Fin nav-bar */
+
+/*Debut section-Categories*/
+.section-discover{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /*width: 80%;*/
+    margin: 140px 0px;
+}
+.discover-content{
+    /*width: 80%;*/
+    margin: 0px 60px;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 50% 1fr;
+    gap: 100px;
+}
+.image1 img{
+    height: 650px;
+    width: 650px;
+}
+h1{
+    font-size: 120px;
+}
+.bar{
+    width: 100%;
+     background-color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+}
+.research-bar{
+    font-size: 10px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    
+}
+.rsh img{
+    background-color: orangered;
+    border: 1px solid orangered;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    margin: 5px 0px;
+    width: 50px;
+    height: 50px;
+}
+.address-date{
+    display: flex;
+    gap: 20px;
+}
+/*Fin Section-Discover*/
+
+/* Section principale */
+.categories-section {
+  max-width: 80%;
+  margin: 50px;
+}
+.categories-header h2 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.categories-header p {
+  font-size: 14px;
+  color: #666;
+}
+.categories-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  gap: 15px;
+}
+
+.category-image {
+  text-align: center;
+  position: relative;
+}
+
+.category-image img {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50% / 60%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.category-image .label {
+  position: absolute;
+  top: 65px;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+/* Debut section-adv*/
+.section-adv{
+     flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 140px 0px;
+    gap: 50px;
+}
+.adv-content{
+     width: 90%;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 50px;
+}
+.Image2 img{
+    height: 500px;
+    width: 500px;
+}
+h5{
+    color: orangered;
+}
+h2{
+    font-size: 40px;
+}
+.success-div{
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+.success{
+    border: 1px solid white;
+    border-radius: 20px;
+    background-color: #ffffff;
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10px 0px 10px;
+    
+}
+h4{
+  font-size: 40px;
+  color: darkorange;
+}
+
+/* Debut Section-direction */
+
+.image-scroll-container {
+    
+    width: 100%;
+    max-width: 90%;
+    /*overflow-x: hiden;*/
+    white-space: nowrap;
+    margin: 0px 40px;
+}
+.image-track{
+    display: flex;
+    width: 100%;
+}
+/*.image-track div{
+  width: 350px;
+  height: 250px;
+}*/
+.image-track div img{
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    margin: 0px 10px;
+}
+.booknow{
+    background-color: #ffffff;
+    border: 1px solid white;
+    padding: 5px;
+    width: 250px;
+    height: 200px;
+    gap: 30px;
+  
+}
+.inside-text{
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    margin: 0px 20px;
+}
+header{
+    font-weight: bold;
+    font-size: 20px;
+}
+.price-block{
+    display: flex;
+}
+.price{
+    width: 150px;
+}
+span{
+    font-weight: bold;
+}
+.book{
+    border: 1px solid black;
+    border-radius: 50px;
+    padding: 5px;
+    &:hover{
+        background-color: black;
+        color: white;
+    }
+}
